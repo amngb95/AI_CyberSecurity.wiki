@@ -1,4 +1,3 @@
-# ICP2_CyberSecurity
 
 ## Inference and Validation
 
