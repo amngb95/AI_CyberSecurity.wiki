@@ -34,9 +34,9 @@ Create a network with 784 input units, a hidden layer with 128 units and a ReLU 
 Exercise 1
 Build a model that returns the log-softmax as the output and calculate the loss using the negative log likelihood loss. Note that for nn.LogSoftmax and F.log_softmax you'll need to set the dim keyword argument appropriately. dim=0 calculates softmax across the rows, so each column sums to 1, while dim=1 calculates across the columns so each row sums to 1. Think about what you want the output to be and choose dim appropriately.
 
-![](https://github.com/amngb95/AI_CyberSecurity/blob/master/ICPS/Documents/ICP1_Pic7.PNG)
+![](https://github.com/amngb95/AI_CyberSecurity/blob/master/ICPS/Documents/ICP1_PIC7.PNG)
 
 Exercise 2
 Implement the training pass for our network. If you implemented it correctly, you should see the training loss drop with each epoch.
 
-![](https://github.com/amngb95/AI_CyberSecurity/blob/master/ICPS/Documents/ICP1_Pic7.PNG)
+![](https://github.com/amngb95/AI_CyberSecurity/blob/master/ICPS/Documents/ICP1_Pic8.PNG)
