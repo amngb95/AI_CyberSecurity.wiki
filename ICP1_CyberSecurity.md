@@ -40,3 +40,7 @@ Exercise 2
 Implement the training pass for our network. If you implemented it correctly, you should see the training loss drop with each epoch.
 
 ![](https://github.com/amngb95/AI_CyberSecurity/blob/master/ICPS/Documents/ICP1_Pic8.PNG)
+
+# Video Link
+
+[ICP1_Video](https://www.youtube.com/watch?v=0WuQn-5LGQQ&feature=youtu.be)
