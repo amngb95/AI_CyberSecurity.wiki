@@ -33,5 +33,25 @@ The main objective of this assignment is to:
 
 ![](https://github.com/amngb95/AI_CyberSecurity/blob/master/Lab2/Documents/DI_Score.PNG)
 
+2. Membership Attack on Different Architecture
+
+![](https://github.com/amngb95/AI_CyberSecurity/blob/master/Lab2/Documents/AI_Dataset.PNG)
+
+![](https://github.com/amngb95/AI_CyberSecurity/blob/master/Lab2/Documents/AI_Images.PNG)
+
+![](https://github.com/amngb95/AI_CyberSecurity/blob/master/Lab2/Documents/AI_CNNModel.PNG)
+
+![](https://github.com/amngb95/AI_CyberSecurity/blob/master/Lab2/Documents/AI_TargetModel.PNG)
+
+![](https://github.com/amngb95/AI_CyberSecurity/blob/master/Lab2/Documents/AI_TargetAccuracy.PNG)
+
+![](https://github.com/amngb95/AI_CyberSecurity/blob/master/Lab2/Documents/AI_ShadowModel.PNG)
+
+![](https://github.com/amngb95/AI_CyberSecurity/blob/master/Lab2/Documents/AI_ShadowModelAccuracy.PNG)
+
+![](https://github.com/amngb95/AI_CyberSecurity/blob/master/Lab2/Documents/AI_AttackModel.PNG)
+
+![](https://github.com/amngb95/AI_CyberSecurity/blob/master/Lab2/Documents/AI_Output.PNG)
+
 
 
